@@ -1,0 +1,4 @@
+*.dSYM
+input.txt
+output.txt
+out
